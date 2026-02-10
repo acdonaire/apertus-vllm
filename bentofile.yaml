@@ -1,0 +1,18 @@
+service: "service:ApertusService"
+
+labels:
+  owner: coloqialab
+  model: apertus-8b
+
+include:
+  - "*.py"
+
+python:
+  packages:
+    - bentoml
+    - vllm
+    - transformers
+    - huggingface_hub
+
+docker:
+  python_version: "3.11"
