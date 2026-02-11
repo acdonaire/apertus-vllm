@@ -16,3 +16,6 @@ python:
 
 docker:
   python_version: "3.11"
+  env:
+    HF_HOME: "/data/huggingface"
+    TRANSFORMERS_CACHE: "/data/huggingface"
